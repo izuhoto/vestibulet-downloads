@@ -1,3 +1,15 @@
+# Vestibulet v1.0.26 2026-11-26
+
+This release makes favorites, connected disks, and folder shortcuts easier to use in the filer.
+
+#### Changes
+
+- You can now add items to favorites from a keyboard shortcut (g, then a) and from Actions. A confirmation appears before adding.
+- Removing a favorite from the sidebar with a right-click now asks for confirmation.
+- Connected disks in the sidebar more clearly show when a disk is attached but not yet usable. From the right-click menu, you can unmount or eject a USB drive, or disconnect a network disk, after a confirmation.
+- You can open a folder symbolic link at its real destination (g, then p, Actions, or the right-click menu).
+- Hovering a sidebar item makes the current row easier to see.
+
 # Vestibulet v1.0.25 2026-11-17
 
 This release makes date sorting and lists clearer in the filer and File Search when a date is missing.
