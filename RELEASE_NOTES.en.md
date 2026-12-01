@@ -1,3 +1,12 @@
+# Vestibulet v1.0.27 2026-12-01
+
+This release makes disconnected-disk favorites easier to keep track of in the filer, and lets you adjust list text size.
+
+#### Changes
+
+- When a network disk or similar location is disconnected, favorites and bookmarks stay in the sidebar in a dimmed state instead of disappearing. You cannot open them with a click. When reconnecting is possible, use Mount from the right-click menu.
+- In Settings, you can choose the list text size for the filer and for File Search separately, in five steps. The setting applies to list rows only.
+
 # Vestibulet v1.0.26 2026-11-26
 
 This release makes favorites, connected disks, and folder shortcuts easier to use in the filer.
