@@ -1,3 +1,14 @@
+# Vestibulet v1.0.28 2026-12-15
+
+This release makes it easier to choose the filer list order from the keyboard, and to follow a long folder location.
+
+#### Changes
+
+- You can choose the list order with g, then Shift+S, or with “Sort Columns” in Cmd+Shift+P. You can pick the column, ascending or descending, and for date columns whether folders stay first, in one step. Type to narrow the list; Japanese and English both match. You can choose a column even when it is hidden. The order applies to the list you are currently using.
+- The current order appears at the right end of the path. Click it to open the same order choices. It still appears when that column is hidden.
+- When the path is long, the start and the current folder stay visible, and the middle is replaced with …. A long current folder name also keeps both ends and shortens the middle. While the path is shortened, hover it to see the full path. Click … to see the folders from top to bottom, and choose one to go there.
+- The “Active” label on the list you are using is easier to notice, with a different color.
+
 # Vestibulet v1.0.27 2026-12-01
 
 This release makes disconnected-disk favorites easier to keep track of in the filer, and lets you adjust list text size.
