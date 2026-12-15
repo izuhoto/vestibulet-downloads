@@ -1,3 +1,11 @@
+# Vestibulet v1.0.29 2026-12-15
+
+This release makes it easier to add selected items from Related Items to Bookmarks.
+
+#### Changes
+
+- You can add selected items in Related Items to Bookmarks. Use the right-click menu, or Cmd+D. Items that are already in Bookmarks are left as they are, and a short message tells you so.
+
 # Vestibulet v1.0.28 2026-12-15
 
 This release makes it easier to choose the filer list order from the keyboard, and to follow a long folder location.
