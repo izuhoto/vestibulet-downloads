@@ -1,3 +1,11 @@
+# Vestibulet v1.0.30 2026-12-18
+
+This release makes it easier to read bookmarks and related items together from the terminal or other tools.
+
+#### Changes
+
+- From the terminal or external tools, you can now get your list of bookmarks and the related items linked to a chosen item in one step.
+
 # Vestibulet v1.0.29 2026-12-15
 
 This release makes it easier to add selected items from Related Items to Bookmarks.
