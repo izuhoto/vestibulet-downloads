@@ -1,3 +1,11 @@
+# Vestibulet v1.0.31 2026-12-21
+
+This release treats backup files whose names end with `~` as hidden files in the filer.
+
+#### Changes
+
+- In the filer, backup files whose names end with `~` are now shown only when showing hidden files is turned on, and hidden when it is turned off.
+
 # Vestibulet v1.0.30 2026-12-18
 
 This release makes it easier to read bookmarks and related items together from the terminal or other tools.
